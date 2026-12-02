@@ -34,18 +34,16 @@ Use your Mac from the Claude phone app with the lid closed, packaged as a [Claud
 
 > [!NOTE]
 > This is a personal project, shaped around the author's own use: one Mac, one folder, and the author's Claude Code setup. The dashboard reads `claude -p /usage` output and `~/.claude/sessions/`, which are Claude Code internals and may change with an update. Keeping an Apple Silicon Mac awake with the lid closed through `pmset` is only tested on the author's Mac.
-
-## Alternatives
-
-If you only want the Mac to stay awake with the lid closed, these do that and are more general:
-
-- [agentawake](https://github.com/meshulga/agentawake): a CLI that keeps the Mac awake only while a Claude Code or Codex turn is running, through hooks.
-- [Adrafinil](https://github.com/kageroumado/adrafinil): a menu bar app that keeps the Mac awake while agents work, through hooks or an MCP toggle.
-- [Lidless](https://github.com/nghialuong/Lidless): a menu bar toggle with a timer and battery and temperature guards.
-- [nosleep](https://github.com/tmad4000/nosleep): a bash CLI around `pmset`, with an optional timer.
-- Plain `sudo pmset -a disablesleep 1`, and `0` to undo it.
-
-What this adds is the `claude remote-control` server, kept running and restarted by a launchd daemon, pausing on battery, and the dashboard.
+>
+> If you only want the Mac to stay awake with the lid closed, these do that and are more general:
+>
+> - [agentawake](https://github.com/meshulga/agentawake): a CLI that keeps the Mac awake only while a Claude Code or Codex turn is running, through hooks.
+> - [Adrafinil](https://github.com/kageroumado/adrafinil): a menu bar app that keeps the Mac awake while agents work, through hooks or an MCP toggle.
+> - [Lidless](https://github.com/nghialuong/Lidless): a menu bar toggle with a timer and battery and temperature guards.
+> - [nosleep](https://github.com/tmad4000/nosleep): a bash CLI around `pmset`, with an optional timer.
+> - Plain `sudo pmset -a disablesleep 1`, and `0` to undo it.
+>
+> What this adds is the `claude remote-control` server, kept running and restarted by a launchd daemon, pausing on battery, and the dashboard.
 
 ## Install
 
